@@ -1,0 +1,119 @@
+{
+    "ticker": "1155.KL",
+    "company": "Malayan Banking Berhad",
+    "source_csv": "C:\\Users\\ASUS\\Documents\\Codex\\2026-06-23\\files-mentioned-by-the-user-final\\outputs\\kie4031_stock_rnn\\data\\1155_KL_2010-01-01_2024-12-31.csv",
+    "output_folder": "C:\\Users\\ASUS\\Documents\\Codex\\2026-06-23\\files-mentioned-by-the-user-final\\outputs\\kie4031_stock_rnn\\feature_model_outputs_1155_fixed",
+    "rows_after_feature_engineering": 3604,
+    "date_start": "2010-04-02",
+    "date_end": "2024-12-23",
+    "lookback_days": 60,
+    "prediction_horizon_days": 5,
+    "train_ratio": 0.8,
+    "train_samples": 2824,
+    "test_samples": 721,
+    "target": "Future_Log_Return",
+    "price_reconstruction": "Predicted future price = current price \u00d7 exp(predicted future log return)",
+    "features_used": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Adj Close",
+        "Log_Return",
+        "Daily_Return",
+        "HL_Range",
+        "OC_Change",
+        "Volume_Change",
+        "Log_Volume",
+        "Price_to_MA_5",
+        "Price_to_MA_10",
+        "Price_to_MA_20",
+        "Price_to_MA_60",
+        "Volatility_5",
+        "Volatility_10",
+        "Volatility_20",
+        "Volatility_60",
+        "Momentum_5",
+        "Momentum_10",
+        "Momentum_20",
+        "RSI_14",
+        "MACD",
+        "MACD_Signal",
+        "MACD_Hist",
+        "BB_Width",
+        "BB_Position",
+        "Day_Sin",
+        "Day_Cos",
+        "Month_Sin",
+        "Month_Cos"
+    ],
+    "models_tested": [
+        "Mean_Return",
+        "Persistence",
+        "Linear",
+        "RNN",
+        "GRU",
+        "BiGRU",
+        "LSTM"
+    ],
+    "best_overall_model_by_rmse": "Mean_Return",
+    "best_recurrent_model_by_rmse": "BiGRU",
+    "metrics": [
+        {
+            "Model": "Mean_Return",
+            "RMSE": 0.0945777281821401,
+            "MAE": 0.072310309453306,
+            "MAPE_percent": 0.9370346395775032,
+            "R2": 0.9903285933294587,
+            "Directional_Accuracy_percent": 56.310679611650485
+        },
+        {
+            "Model": "Persistence",
+            "RMSE": 0.09611716818203735,
+            "MAE": 0.0734527187109324,
+            "MAPE_percent": 0.9509472394921975,
+            "R2": 0.9900111883567125,
+            "Directional_Accuracy_percent": 5.547850208044383
+        },
+        {
+            "Model": "BiGRU",
+            "RMSE": 0.0985642905952771,
+            "MAE": 0.07729517714250292,
+            "MAPE_percent": 1.0080838638193261,
+            "R2": 0.9894960876138083,
+            "Directional_Accuracy_percent": 48.68238557558946
+        },
+        {
+            "Model": "LSTM",
+            "RMSE": 0.09865547236125839,
+            "MAE": 0.07628911289405145,
+            "MAPE_percent": 0.9844661123499321,
+            "R2": 0.9894766442983978,
+            "Directional_Accuracy_percent": 47.43411927877948
+        },
+        {
+            "Model": "RNN",
+            "RMSE": 0.10039205597189774,
+            "MAE": 0.07984796780034409,
+            "MAPE_percent": 1.0306936751518265,
+            "R2": 0.9891029087772071,
+            "Directional_Accuracy_percent": 49.375866851595006
+        },
+        {
+            "Model": "GRU",
+            "RMSE": 0.1013981394422085,
+            "MAE": 0.07885998880701128,
+            "MAPE_percent": 1.0116810612763918,
+            "R2": 0.9888834029953025,
+            "Directional_Accuracy_percent": 51.87239944521498
+        },
+        {
+            "Model": "Linear",
+            "RMSE": 0.22984522433215224,
+            "MAE": 0.1709222413764661,
+            "MAPE_percent": 2.133303249130969,
+            "R2": 0.9428807023409851,
+            "Directional_Accuracy_percent": 46.463245492371705
+        }
+    ]
+}

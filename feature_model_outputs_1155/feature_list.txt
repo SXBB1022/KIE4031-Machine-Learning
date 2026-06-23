@@ -1,0 +1,34 @@
+Features used in the model:
+
+- Open
+- High
+- Low
+- Close
+- Adj Close
+- Log_Return
+- Daily_Return
+- HL_Range
+- OC_Change
+- Volume_Change
+- Log_Volume
+- Price_to_MA_5
+- Price_to_MA_10
+- Price_to_MA_20
+- Price_to_MA_60
+- Volatility_5
+- Volatility_10
+- Volatility_20
+- Volatility_60
+- Momentum_5
+- Momentum_10
+- Momentum_20
+- RSI_14
+- MACD
+- MACD_Signal
+- MACD_Hist
+- BB_Width
+- BB_Position
+- Day_Sin
+- Day_Cos
+- Month_Sin
+- Month_Cos

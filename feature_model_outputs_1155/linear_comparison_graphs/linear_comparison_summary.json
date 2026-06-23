@@ -1,0 +1,127 @@
+{
+    "ticker": "1155.KL",
+    "company": "Malayan Banking Berhad",
+    "prediction_horizon_days": 5,
+    "prediction_file_used": "C:\\Users\\ASUS\\Documents\\Codex\\2026-06-23\\files-mentioned-by-the-user-final\\outputs\\kie4031_stock_rnn\\feature_model_outputs_1155_fixed\\test_predictions_feature_model.csv",
+    "output_folder": "C:\\Users\\ASUS\\Documents\\Codex\\2026-06-23\\files-mentioned-by-the-user-final\\outputs\\kie4031_stock_rnn\\feature_model_outputs_1155_fixed\\linear_comparison_graphs",
+    "main_comparison": "Best RNN-based model compared against Linear Regression",
+    "best_rnn_model_by_rmse": "BiGRU",
+    "linear_rmse": 0.2298452243321522,
+    "linear_mae": 0.1709222413764661,
+    "linear_mape_percent": 2.133303249130969,
+    "report_metrics_vs_linear": [
+        {
+            "Model": "BiGRU",
+            "RMSE": 0.09856429059527709,
+            "MAE": 0.0772951771425029,
+            "MAPE_percent": 1.0080838638193261,
+            "R2": 0.9894960876138083,
+            "Directional_Accuracy_percent": 48.68238557558946,
+            "RMSE_Improvement_Over_Linear_percent": 57.11710309332309,
+            "MAE_Improvement_Over_Linear_percent": 54.77757808461228,
+            "MAPE_Improvement_Over_Linear_percent": 52.74540250055948
+        },
+        {
+            "Model": "LSTM",
+            "RMSE": 0.09865547236125835,
+            "MAE": 0.07628911289405145,
+            "MAPE_percent": 0.9844661123499321,
+            "R2": 0.9894766442983978,
+            "Directional_Accuracy_percent": 47.43411927877948,
+            "RMSE_Improvement_Over_Linear_percent": 57.07743215117226,
+            "MAE_Improvement_Over_Linear_percent": 55.36618740798029,
+            "MAPE_Improvement_Over_Linear_percent": 53.8525002129459
+        },
+        {
+            "Model": "RNN",
+            "RMSE": 0.10039205597189772,
+            "MAE": 0.07984796780034407,
+            "MAPE_percent": 1.0306936751518263,
+            "R2": 0.9891029087772071,
+            "Directional_Accuracy_percent": 49.375866851595006,
+            "RMSE_Improvement_Over_Linear_percent": 56.32188736415951,
+            "MAE_Improvement_Over_Linear_percent": 53.28403889551488,
+            "MAPE_Improvement_Over_Linear_percent": 51.685552648377865
+        },
+        {
+            "Model": "GRU",
+            "RMSE": 0.10139813944220846,
+            "MAE": 0.07885998880701127,
+            "MAPE_percent": 1.0116810612763913,
+            "R2": 0.9888834029953026,
+            "Directional_Accuracy_percent": 51.87239944521498,
+            "RMSE_Improvement_Over_Linear_percent": 55.88416520863764,
+            "MAE_Improvement_Over_Linear_percent": 53.86206723482078,
+            "MAPE_Improvement_Over_Linear_percent": 52.576781491871174
+        },
+        {
+            "Model": "Linear",
+            "RMSE": 0.2298452243321522,
+            "MAE": 0.1709222413764661,
+            "MAPE_percent": 2.133303249130969,
+            "R2": 0.9428807023409851,
+            "Directional_Accuracy_percent": 46.463245492371705,
+            "RMSE_Improvement_Over_Linear_percent": 0.0,
+            "MAE_Improvement_Over_Linear_percent": 0.0,
+            "MAPE_Improvement_Over_Linear_percent": 0.0
+        }
+    ],
+    "full_metrics_including_simple_baselines": [
+        {
+            "Model": "Mean_Return",
+            "RMSE": 0.09457772818214008,
+            "MAE": 0.072310309453306,
+            "MAPE_percent": 0.9370346395775031,
+            "R2": 0.9903285933294587,
+            "Directional_Accuracy_percent": 56.310679611650485
+        },
+        {
+            "Model": "Persistence",
+            "RMSE": 0.09611716818203735,
+            "MAE": 0.0734527187109324,
+            "MAPE_percent": 0.9509472394921975,
+            "R2": 0.9900111883567125,
+            "Directional_Accuracy_percent": 5.547850208044383
+        },
+        {
+            "Model": "BiGRU",
+            "RMSE": 0.09856429059527709,
+            "MAE": 0.0772951771425029,
+            "MAPE_percent": 1.0080838638193261,
+            "R2": 0.9894960876138083,
+            "Directional_Accuracy_percent": 48.68238557558946
+        },
+        {
+            "Model": "LSTM",
+            "RMSE": 0.09865547236125835,
+            "MAE": 0.07628911289405145,
+            "MAPE_percent": 0.9844661123499321,
+            "R2": 0.9894766442983978,
+            "Directional_Accuracy_percent": 47.43411927877948
+        },
+        {
+            "Model": "RNN",
+            "RMSE": 0.10039205597189772,
+            "MAE": 0.07984796780034407,
+            "MAPE_percent": 1.0306936751518263,
+            "R2": 0.9891029087772071,
+            "Directional_Accuracy_percent": 49.375866851595006
+        },
+        {
+            "Model": "GRU",
+            "RMSE": 0.10139813944220846,
+            "MAE": 0.07885998880701127,
+            "MAPE_percent": 1.0116810612763913,
+            "R2": 0.9888834029953026,
+            "Directional_Accuracy_percent": 51.87239944521498
+        },
+        {
+            "Model": "Linear",
+            "RMSE": 0.2298452243321522,
+            "MAE": 0.1709222413764661,
+            "MAPE_percent": 2.133303249130969,
+            "R2": 0.9428807023409851,
+            "Directional_Accuracy_percent": 46.463245492371705
+        }
+    ]
+}
